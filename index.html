@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyPortfolio</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <ul class="nav-list">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+    </ul>
+  </nav>
+
+  <header id="hero" class="hero-section">
+    <div class="container">
+      <h1>Hi, I'm Dince</h1>
+      <p>website programing beginners </p>
+      <a href="#projects" class="btn-primary">View Projects</a>
+    </div>
+  </header>
+
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Sebagai mahasiswa Teknologi Informasi pemula dalam pemrograman website, saya sedang mempelajari dasar-dasar pembuatan situs web menggunakan bahasa pemrograman seperti HTML, CSS, dan JavaScript. Saya fokus memahami bagaimana membangun struktur halaman web, menata tampilan, serta menambahkan interaktivitas untuk membuat website yang fungsional dan menarik. Pembelajaran ini menjadi langkah awal penting dalam mengembangkan kemampuan saya untuk menciptakan aplikasi web yang efisien dan responsif sesuai kebutuhan pengguna.</p>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <h2>Projects</h2>
+      
+      <div class="project-item">
+        <h3><a href="#" class="project-link" data-detail="detail1">Project One</a></h3>
+        <p>A simple responsive website built with HTML, CSS and JavaScript.</p>
+      </div>
+
+      <div class="project-item">
+        <h3><a href="#" class="project-link" data-detail="detail2">Project Two</a></h3>
+        <p>An interactive to-do list app using vanilla JavaScript.</p>
+      </div>
+
+      <div class="project-item">
+        <h3><a href="#" class="project-link" data-detail="detail3">Project Three</a></h3>
+        <p>A portfolio gallery with responsive design and animations.</p>
+      </div>
+
+      <div id="project-detail" class="project-detail hidden">
+        <button id="closeDetail">Close</button>
+        <div id="detail1" class="detail-content hidden">
+          <h3>Project One Details</h3>
+          <p>This project is a responsive website using flexbox, media queries, and JavaScript for interactivity.</p>
+        </div>
+        <div id="detail2" class="detail-content hidden">
+          <h3>Project Two Details</h3>
+          <p>This project is a to-do list app where you can add, delete and mark tasks as done using native JavaScript.</p>
+        </div>
+        <div id="detail3" class="detail-content hidden">
+          <h3>Project Three Details</h3>
+          <p>This portfolio gallery showcases animations and responsive layouts with CSS and JavaScript.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
